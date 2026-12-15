@@ -12,6 +12,10 @@ It runs as its own app, and Uxie has it built in too.
 
 > **This is a showcase repo.** The source code is private.
 
+| Controls | Stats | Customize |
+|---|---|---|
+| ![Controls tab with Wi-Fi, Bluetooth and dark mode tiles](media/screenshot-controls.jpg) | ![Stats tab describing CPU, memory and graphics in plain words](media/screenshot-stats.jpg) | ![Customize tab with a live preview of the pill and mascot picker](media/screenshot-customize.jpg) |
+
 ## What's on the pill
 
 - **Now playing:** album cover, title, artist and bars that dance in the cover's colour, with lyrics that slide in on time (Tamil and Hindi songs in English letters).
